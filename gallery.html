@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería - Paul Villegas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Galería</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="about.html">Acerca de</a></li>
+      <li><a href="contact.html">Contacto</a></li>
+      <li><a href="gallery.html">Galería</a></li>
+    </ul>
+  </nav>
+
+  <section class="gallery">
+    <h2>Mis Fotos y Videos</h2>
+    <div class="grid">
+      <figure>
+        <img src="img/flow-minecraft.jpg" alt="flow minecraft">
+        <figcaption>Flow Minecraft</figcaption>
+      </figure>
+      <figure>
+        <img src="img/publicidad.jpg" alt="Publicidad creativa">
+        <figcaption>Publicidad creativa</figcaption>
+      </figure>
+      <figure>
+        <video controls>
+          <source src="img/comercial.mp4" type="video/mp4">
+          Tu navegador no soporta video.
+        </video>
+        <figcaption>Comercial</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Subir Archivos</h2>
+    <form>
+      <label for="file">Selecciona un archivo:</label>
+      <input type="file" id="file" name="file">
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Paul Villegas</p>
+  </footer>
+</body>
+</html>
